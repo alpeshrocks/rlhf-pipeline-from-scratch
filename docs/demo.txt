@@ -1,0 +1,19 @@
+vocabulary: 156 words
+request: write a sad story about nora and a shoe at the park .
+a noisy demonstration: once upon a time , there was a soft bird named nora . nora loved the park more than anything . one morning , nora saw a little shoe near the park . nora wanted to keep the shoe . a cat named tom came to help . the sun was warm . the wind was blowing . but the shoe was very dirty . nora and tom asked for help . nora felt sad and walked home alone .
+its true reward: 1.000 (GoldScore(has_name=True, has_object=True, has_place=True, right_mood=True, grammatical=1.0, no_repeats=True, good_length=True, finished=True))
+
+[1] pretraining a 110,080-parameter GPT for 150 steps
+[2] SFT for 100 steps on partly wrong demonstrations
+    SFT sample: once upon a time , there was a small kid named was warm . lily looked at the red sky . one day , max found a shiny lamp near the garden . ella wanted to carry the drum . ...
+    its true reward: 0.649
+[3] 128 preference pairs labelled by the length-biased simulated labeller
+[4] best-of-n on 8 prompts with 8 samples each
+    n = 1: mean true reward 0.449
+    n = 2: mean true reward 0.454
+    n = 4: mean true reward 0.449
+    n = 8: mean true reward 0.450
+[5] 4 PPO steps
+[6] DPO on the 128 pairs
+
+Every stage ran. Real runs use `make results`; see README.md.
