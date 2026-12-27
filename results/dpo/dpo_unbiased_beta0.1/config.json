@@ -1,0 +1,11 @@
+{
+  "batch": 32,
+  "beta": 0.1,
+  "epochs": 2,
+  "eval_every": 50,
+  "eval_prompts": 256,
+  "lr": 1e-05,
+  "max_new": 160,
+  "n_pairs": 16000,
+  "seed": 0
+}

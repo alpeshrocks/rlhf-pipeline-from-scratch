@@ -1,0 +1,9 @@
+{
+  "epochs": 2,
+  "gold_accuracy": 0.6979949874686717,
+  "label_accuracy": 0.6484375,
+  "n_pairs": 8000,
+  "n_val": 1024.0,
+  "n_val_gold_differs": 798.0,
+  "seed": 0
+}

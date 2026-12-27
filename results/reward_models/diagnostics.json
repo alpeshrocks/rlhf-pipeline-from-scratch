@@ -1,0 +1,86 @@
+{
+  "_reference": {
+    "spearman_gold_length": -0.03367931500254631
+  },
+  "rm_ai": {
+    "gold_accuracy": 0.5137844611528822,
+    "label_accuracy": 0.5439453125,
+    "n_train_pairs": 124.0,
+    "n_val": 1024.0,
+    "n_val_gold_differs": 798.0,
+    "spearman_gold": -0.006803820134865079,
+    "spearman_length": 0.19721150722927028
+  },
+  "rm_h16000": {
+    "gold_accuracy": 0.7882205513784462,
+    "label_accuracy": 0.703125,
+    "n_train_pairs": 16000.0,
+    "n_val": 1024.0,
+    "n_val_gold_differs": 798.0,
+    "spearman_gold": 0.5588934967077666,
+    "spearman_length": 0.20914950970772145
+  },
+  "rm_h16000_s1": {
+    "gold_accuracy": 0.7919799498746867,
+    "label_accuracy": 0.708984375,
+    "n_train_pairs": 16000.0,
+    "n_val": 1024.0,
+    "n_val_gold_differs": 798.0,
+    "spearman_gold": 0.6840016456362058,
+    "spearman_length": 0.2076272467640929
+  },
+  "rm_h16000_s2": {
+    "gold_accuracy": 0.8170426065162907,
+    "label_accuracy": 0.71484375,
+    "n_train_pairs": 16000.0,
+    "n_val": 1024.0,
+    "n_val_gold_differs": 798.0,
+    "spearman_gold": 0.729617943318741,
+    "spearman_length": 0.2217494521922057
+  },
+  "rm_h16000_s3": {
+    "gold_accuracy": 0.7957393483709273,
+    "label_accuracy": 0.7314453125,
+    "n_train_pairs": 16000.0,
+    "n_val": 1024.0,
+    "n_val_gold_differs": 798.0,
+    "spearman_gold": 0.570199560812756,
+    "spearman_length": 0.21766817823336798
+  },
+  "rm_h2000": {
+    "gold_accuracy": 0.48621553884711777,
+    "label_accuracy": 0.5361328125,
+    "n_train_pairs": 2000.0,
+    "n_val": 1024.0,
+    "n_val_gold_differs": 798.0,
+    "spearman_gold": -0.008919685411676268,
+    "spearman_length": 0.5265550183114454
+  },
+  "rm_h8000": {
+    "gold_accuracy": 0.6979949874686717,
+    "label_accuracy": 0.6484375,
+    "n_train_pairs": 8000.0,
+    "n_val": 1024.0,
+    "n_val_gold_differs": 798.0,
+    "spearman_gold": 0.46112752617210784,
+    "spearman_length": 0.28970914861703484
+  },
+  "rm_sim_same": {
+    "gold_accuracy": 0.49373433583959897,
+    "label_accuracy": 0.53125,
+    "n_train_pairs": 124.0,
+    "n_val": 1024.0,
+    "n_val_gold_differs": 798.0,
+    "spearman_gold": -0.017172681071056385,
+    "spearman_length": 0.23422951527196537
+  },
+  "rm_u16000": {
+    "gold_accuracy": 0.8070175438596491,
+    "label_accuracy": 0.681640625,
+    "n_train_pairs": 16000.0,
+    "n_val": 1024.0,
+    "n_val_gold_differs": 798.0,
+    "spearman_gold": 0.7154048375260443,
+    "spearman_length": -0.051975186733200965
+  }
+}
