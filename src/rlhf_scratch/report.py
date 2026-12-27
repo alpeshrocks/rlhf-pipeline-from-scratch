@@ -102,7 +102,11 @@ def _bon_table() -> list[str]:
         "| Picked by | " + " | ".join(f"n = {n}" for n in cols) + " | Best n | Length at n = 64 |",
         "| --- | " + " | ".join("---" for _ in cols) + " | --- | --- |",
     ]
-    for name, curve in bon.items():
+    order = ["gold", "keyword", "rm_h2000", "rm_h8000", "rm_h16000", "rm_h16000_s1", "rm_h16000_s2",
+             "rm_h16000_s3", "ensemble_mean", "ensemble_min", "rm_u16000", "rm_sim_same", "rm_ai"]  # fmt: skip
+    names = [n for n in order if n in bon] + [n for n in bon if n not in order]
+    for name in names:
+        curve = bon[name]
         golds = {int(n): v["gold"] for n, v in curve.items()}
         best = max(golds, key=lambda n: golds[n][0])
         lines.append(
